@@ -65,3 +65,9 @@ export function relatedSlugs(slug: string, releases: readonly Linkable[]): strin
     .map((release) => release.slug);
   return [...new Set([...outgoing, ...incoming])].filter((candidate) => candidate !== slug && visible.has(candidate));
 }
+
+/** Trims the text and appends a period unless it already ends in `.`, `!` or `?`. */
+export function withTerminalPeriod(text: string): string {
+  const trimmed = text.trim();
+  return trimmed === "" || /[.!?]$/.test(trimmed) ? trimmed : `${trimmed}.`;
+}
