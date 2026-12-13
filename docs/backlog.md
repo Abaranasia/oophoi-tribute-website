@@ -6,7 +6,7 @@ Open work for the next slices, most important first.
 
 Postponed: for simplicity, the owner's email is now shown on `/about`, and `/gallery` and `/memorial` point there. Revisit the form later, and remove the address from the site when it ships. The idea: add a small, simple contact form instead, used for questions, corrections, photo submissions and memorial tributes.
 
-- Pages: `/about`, plus links to it from `/memorial` (tributes) and `/gallery` (photos).
+- Pages: `/about`, plus links to it from `/memorial` (tributes) and `/gallery` (photos). When the form ships, update the pointer sentences on `/gallery` and `/memorial` ("write via the About page", linking to `/about/#contact-heading`) and remove `contactEmail` from `src/features/shared/config/site.ts`.
 - Fields: name, email (for the reply), message. Optionally an attachment or link for photos.
 - The site is static, so it needs a form backend. Choose one when the hosting is decided:
   - a hosted form service (no server code)
