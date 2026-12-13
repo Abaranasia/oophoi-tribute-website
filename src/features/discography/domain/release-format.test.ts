@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { creditLine, relatedSlugs, releaseDescription } from "./release-format";
+import { creditLine, relatedSlugs, releaseDescription, withTerminalPeriod } from "./release-format";
 import { RELEASE_TYPE_LABELS } from "./release-types";
 
 describe("creditLine", () => {
@@ -109,5 +109,33 @@ describe("relatedSlugs", () => {
     expect(relatedSlugs("athlit", all)).toEqual(["schwingungen"]);
     expect(relatedSlugs("meditation", all)).toEqual(["mare-vaporum"]);
     expect(relatedSlugs("mare-vaporum", all)).toEqual(["meditation"]);
+  });
+});
+
+describe("withTerminalPeriod", () => {
+  it("adds a period when the text has no terminal punctuation", () => {
+    expect(withTerminalPeriod("Limited to 500 copies")).toBe("Limited to 500 copies.");
+  });
+
+  it("leaves text that already ends in a period, exclamation or question mark", () => {
+    expect(withTerminalPeriod("Limited to 500 copies.")).toBe("Limited to 500 copies.");
+    expect(withTerminalPeriod("Sold out!")).toBe("Sold out!");
+    expect(withTerminalPeriod("Why not?")).toBe("Why not?");
+  });
+
+  it("trims trailing whitespace", () => {
+    expect(withTerminalPeriod("Sold out  \n")).toBe("Sold out.");
+    expect(withTerminalPeriod("Sold out.  ")).toBe("Sold out.");
+  });
+
+  it("still adds a period after a closing parenthesis", () => {
+    expect(withTerminalPeriod("Included in Whispers from the Noisy Void (2007)")).toBe(
+      "Included in Whispers from the Noisy Void (2007).",
+    );
+  });
+
+  it("leaves an empty string unchanged", () => {
+    expect(withTerminalPeriod("")).toBe("");
+    expect(withTerminalPeriod("   ")).toBe("");
   });
 });
