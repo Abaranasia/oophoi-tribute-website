@@ -39,4 +39,4 @@ The owner's email is in the history of `5d75f4d` (`docs/copy-changes.md`, row 16
 - EP Collection covers (vol. 1–5, 7, 9): the only Discogs images are about 200px, so they still use the legacy thumbnails. Find better scans.
 - Missing releases: Penumbra Recollected 1–4, Signals From The Great Beyond 2 and 3, Celestial Geometries 2, The Dreaming Waters and The November Earth are on Bandcamp or Databloem but not on the site.
 - Ambiguous matches: Signals From The Great Beyond (vol. 1), and Time Fragments vol. 1 and vol. 3 on Databloem, whose subtitles differ.
-- Production domain: set `SITE_URL`.
+- Production domain: `oophoi.com`, set through `SITE_URL` in the deploy workflow and `public/CNAME`. Before the first deploy, enable Pages (Settings → Pages → Source: GitHub Actions), set the custom domain and point its DNS at GitHub Pages.
