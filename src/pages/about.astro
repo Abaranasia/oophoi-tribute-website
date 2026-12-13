@@ -1,5 +1,5 @@
 ---
-import { externalLinks } from "@features/shared/config/site";
+import { contactEmail, externalLinks } from "@features/shared/config/site";
 import ProsePage from "@features/shared/components/ProsePage.astro";
 import ProseSection from "@features/shared/components/ProseSection.astro";
 import BaseLayout from "@features/shared/layouts/BaseLayout.astro";
@@ -38,6 +38,12 @@ const sources = [
           </li>
         ))}
       </ul>
+    </ProseSection>
+
+    <ProseSection id="contact" title="Contact">
+      <p>
+        For questions, suggestions or submissions, please write to <a href={`mailto:${contactEmail}`}>{contactEmail}</a>.
+      </p>
     </ProseSection>
 
     <ProseSection id="credits" title="Credits">

@@ -2,11 +2,11 @@
 
 Open work for the next slices, most important first.
 
-## Contact form (replaces the owner's email address)
+## Contact form (postponed)
 
-The owner's email is not published anywhere on the site. Add a small, simple contact form instead, used for questions, corrections, photo submissions and memorial tributes.
+Postponed: for simplicity, the owner's email is now shown on `/about`, and `/gallery` and `/memorial` point there. Revisit the form later, and remove the address from the site when it ships. The idea: add a small, simple contact form instead, used for questions, corrections, photo submissions and memorial tributes.
 
-- Pages: `/about`, plus links to it from `/memorial` (tributes) and `/gallery` (photos).
+- Pages: `/about`, plus links to it from `/memorial` (tributes) and `/gallery` (photos). When the form ships, update the pointer sentences on `/gallery` and `/memorial` ("write via the About page", linking to `/about/#contact-heading`) and remove `contactEmail` from `src/features/shared/config/site.ts`.
 - Fields: name, email (for the reply), message. Optionally an attachment or link for photos.
 - The site is static, so it needs a form backend. Choose one when the hosting is decided:
   - a hosted form service (no server code)
@@ -18,7 +18,7 @@ The owner's email is not published anywhere on the site. Add a small, simple con
 
 ## Email in git history
 
-The owner's email is still in the history of `5d75f4d` (`docs/copy-changes.md`, row 16), which is pushed on `feat/foundation-discography`. Commit `b1fc4ef` removed it from the current files. The owner chose to leave the history as it is for now. Removing it later means rewriting that commit and force-pushing.
+The owner's email is in the history of `5d75f4d` (`docs/copy-changes.md`, row 16), which is pushed on `feat/foundation-discography`. Commit `b1fc4ef` removed it from the current files; it is shown again on `/about` only (see "Contact form"). The owner chose to leave the history as it is for now. Removing it later means rewriting that commit and force-pushing.
 
 ## Content the owner needs to supply or check
 

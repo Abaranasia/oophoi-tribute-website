@@ -26,7 +26,7 @@ Each row lists the legacy text, the new text, and why it changed. Sources: legac
 |---|---|---|---|
 | 14 | "The purpose of this website is purely to inform about the life and music of the ambient artist Oöphoi (Gianluigi Gasparetti) and does not have any commercial intent." | "This website exists only to share information about the life and music of the ambient artist Oöphoi (Gianluigi Gasparetti). It is unofficial and has no commercial purpose." | Grammar (the original sentence had no subject for "does not have"). |
 | 15 | "Most of the information collected here was taken from Wikipedia, Discogs and other sources including forums, blogs and personal friends (sources linked)." | "Most of the information here comes from Wikipedia, Discogs and other sources, including forums, blogs and personal friends. Sources are linked where they are used." | Clearer wording; the parenthetical became its own sentence. |
-| 16 | "For any question, suggestion or submission please contact: [owner email]" | "For questions, suggestions or submissions, please write to [owner email]." (mailto link) | Grammar. **Please confirm that this address should be public.** |
+| 16 | "For any question, suggestion or submission please contact: [owner email]" | "For questions, suggestions or submissions, please write to [owner email]." (mailto link) | Grammar. The address is shown only on `/about` (see rows 53 and 69). |
 
 ## Release data
 
@@ -91,7 +91,7 @@ Sources: legacy `biography.html`, `index.html`, `Umbra.html`, `Penumbra.html`, `
 | 50 | (no alt text on any image) | A factual alt text for each of the 21 photos | Accessibility. People are named only where the legacy caption names them; nobody is named in the 2006 outdoor live set photo. |
 | 51 | (unused files `03.jpg`, `Ophoi+O6.jpg`, `Ophoi+concert10.jpg`, `04.jpg`, `Ophoi++Tau+Ceti+24560.jpg`, `Ophoi++Tau+Ceti+55346.jpg`) | Added, with captions "An outdoor live set; the photo is dated 03/06/2006", "Gianluigi Gasparetti with a wooden flute", "Oöphoi at an evening concert", a caption for the quote card (row 52), and "Oöphoi and Tau Ceti" for the last two | New groups "Live" and "Other photos" hold the three that fit none of the legacy groups. "concert" comes from the file name `Ophoi+concert10.jpg`. The date on `03.jpg` is quoted as printed (day/month order unknown). |
 | 52 | (`04.jpg`: a card on a tree reading "Nel silenzio della notte colgo il respiro dell'Universo." – Oophoi) | Caption: "A card with words by Oöphoi, tied to a tree: “Nel silenzio della notte colgo il respiro dell’Universo” (“In the silence of the night I catch the breath of the Universe”)" | **The English translation is ours.** |
-| 53 | "All images are copyrighted by their respective copyright owners. Most of them were found on the internet. If you own more pictures and want to share them here, please contact us." (mailto) | "All images are copyrighted by their respective owners. Most of them were found on the internet." | "copyright owners" repetition; the contact sentence was dropped because the email address is no longer published. |
+| 53 | "All images are copyrighted by their respective copyright owners. Most of them were found on the internet. If you own more pictures and want to share them here, please contact us." (mailto) | "All images are copyrighted by their respective owners. Most of them were found on the internet." | "copyright owners" repetition; the contact sentence was dropped from the gallery; the address now lives only on `/about`, and the gallery links there. |
 
 ## News (from `news.html`)
 
@@ -122,6 +122,6 @@ Sources: legacy `biography.html`, `index.html`, `Umbra.html`, `Penumbra.html`, `
 
 | # | Original (legacy) | New | Reason |
 |---|---|---|---|
-| 69 | Row 16: "For questions, suggestions or submissions, please write to [owner email]." | removed | The owner asked not to publish the email address. |
+| 69 | Row 16: "For questions, suggestions or submissions, please write to [owner email]." | Moved to `/about` as a "Contact" section (mailto link there only); `/gallery` and `/memorial` link to `/about/` instead | The owner chose to show the address only on `/about` for simplicity and to postpone the contact form. |
 | 70 | "…(sources linked)." | A "Sources" list: Wikipedia, Discogs (`discogs.com/artist/162295-O%C3%B6phoi`), *Deep Listenings* (archived), the Hypnos obituary, the Hypnos tribute broadcast and the Hypnos forum thread (archived). | `archiaro.it` from `sources/` was dropped (unrelated). |
 | 71 | (none) | "Credits: This tribute site was created by Ran Kirlian." (link to `https://www.rankirlian.com/`) | Site author credit, as requested. |

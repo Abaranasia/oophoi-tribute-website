@@ -30,6 +30,9 @@ export const labelNavigation: readonly NavItem[] = [
 /** Oöphoi's Discogs artist id, the single source for every link to his Discogs page. */
 export const OOPHOI_DISCOGS_ARTIST_ID = 162295;
 
+/** Public contact address, shown only on the About page. */
+export const contactEmail = "ran@rankirlian.com";
+
 /** External sources, archived where the original is offline. */
 export const externalLinks = {
   deepListenings: "https://web.archive.org/web/20250904043656/https://digilander.libero.it/ducaeconte/pages/INDICE.htm",
