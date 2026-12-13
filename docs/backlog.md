@@ -33,7 +33,9 @@ The owner's email is still in the history of `5d75f4d` (`docs/copy-changes.md`, 
 `pnpm enrich` built `docs/enrichment-report.md` from Discogs, Bandcamp and Databloem. `--apply` filled the empty fields and replaced the 90px covers. What is left:
 
 - Conflicts: resolved. 15 formats now follow Discogs (11 `CDr, Album` and 4 with added qualifiers). The site values stay for potala, time-fragments-the-complete-series and calm-dream (Discogs adds noise such as bitrates). The tracklists of lightnoise, world-of-shadows and calm-dream also stay: Bandcamp and Databloem only list the compilation Whispers from the Noisy Void, and the calm-dream tracks already live in `mare-imbrium.json`.
-- Notes: Discogs notes are proposed for 144 releases and were not applied. Copy only the useful ones.
+- Notes: done. 90 cleaned or hand-written notes were added (81 automated, 8 hand-written and time-fragments-the-complete-series). Skipped on purpose: packaging-only boilerplate, the 22 Discogs-ID duplicate-edition slugs (for example `canyon-387738`), and whispers-from-the-noisy-void, whose note was only dangling Discogs links.
+- Time Fragments Vol. 1 tracklist: a Discogs contributor note says tracks A3 and A4 are misspelled and should read "A Gathering Of Pygmy Gods". Check the tracklist of `time-fragments-vol-1` on the site.
+- Lost recording dates: the © lines were dropped from the notes, so the mare-* albums lost their recording month and year ("Composed and recorded in the Kiva"). Restore the dates if wanted.
 - EP Collection covers (vol. 1–5, 7, 9): the only Discogs images are about 200px, so they still use the legacy thumbnails. Find better scans.
 - Missing releases: Penumbra Recollected 1–4, Signals From The Great Beyond 2 and 3, Celestial Geometries 2, The Dreaming Waters and The November Earth are on Bandcamp or Databloem but not on the site.
 - Ambiguous matches: Signals From The Great Beyond (vol. 1), and Time Fragments vol. 1 and vol. 3 on Databloem, whose subtitles differ.
